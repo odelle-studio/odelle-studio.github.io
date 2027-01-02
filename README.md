@@ -1,3 +1,3 @@
-# Odelle website
+# sapphical.com
 
-Privacy policy, terms, safety protocol, account deletion and support pages for the Odelle app. Served by GitHub Pages at https://odelle-studio.github.io. The pages are generated from the app's legal text; edit them there, not here.
+Sapphical is now L3S. Every page here forwards to the same page on https://l3s.app. Keep this repository and its CNAME file: older versions of the app still link to sapphical.com.
